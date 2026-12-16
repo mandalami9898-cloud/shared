@@ -1,3 +1,3 @@
 def call (){
-  hello.txt
+  echo "hello world and jenkins"
 }
